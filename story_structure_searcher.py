@@ -2028,7 +2028,7 @@ if __name__ == "__main__":
         experiment_variations=[
             "count_peeking_distracted_as_action"
         ],  # , 'verify_final_story_for_state_updates'],
-        dir_to_write="logs_debug_dec4_fixed_restrictions",
+        dir_to_write="logs",
     )
 
     for i, (story_type, num_people, num_moves, num_rooms, max_sentences) in enumerate(

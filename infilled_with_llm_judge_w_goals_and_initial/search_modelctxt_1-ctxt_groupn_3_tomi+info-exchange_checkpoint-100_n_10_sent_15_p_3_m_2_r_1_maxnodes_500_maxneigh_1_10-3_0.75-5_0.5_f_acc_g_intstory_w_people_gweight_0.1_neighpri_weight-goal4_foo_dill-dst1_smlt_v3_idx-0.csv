@@ -1,0 +1,66 @@
+,new_information,new_information_indices,next_story_step,infilling_grouping_type,accumulated_infilled_story,raw_story,next_story_step_accepted,time,characters_goals,story_context,is_story_surface_valid,possible_issues_surface_list,is_story_structure_valid,possible_issues_structure_list,is_adhoc_checks_valid,possible_issues_adhoc_checks_list,num_calls_llm_judge_surface,num_calls_llm_judge_structure,num_calls_llm_judge_adhoc,prompt_story_length,prompt_infilling_text_type,people_with_personas,num_tries_completions
+0,Dylan entered the courtroom.,[0],"With a steady stride, Dylan made his way to the courtroom, eyeing the file box.",dst1,"The courtroom was quiet, its walls lined with ancient wood andしっ JMenuItem ""itura 木材，这里使用简单的现代词汇来表达房间的氛围。""应该改为：
+
+The courtroom was quiet, its walls lined with weathered wood and turmoil.
+
+The metal file box sat prominently in the corner, gleaming under the overhead light. With a steady stride, Dylan made his way to the courtroom, eyeing the file box.","['Dylan entered the courtroom.', 'Dylan moved the stack of case files to the metal file box, which is also located in the courtroom.', 'Dylan told privately to Laura that the stack of case files is in the metal file box.', 'Laura entered the courtroom.', 'Laura told privately to Ian that the stack of case files is in the metal file box.', 'Laura moved the stack of case files to the leather briefcase, which is also located in the courtroom.']",False,1745872870.3755753,"
+* Dylan: To ensure the case files are properly stored.
+* Laura: To keep the location of the case files confidential.
+* Ian: To maintain order in the courtroom.
+* Hannah: To assist Dylan and Laura with their tasks.","The courtroom was quiet, its walls lined with ancient wood andしっ JMenuItem ""itura 木材，这里使用简单的现代词汇来表达房间的氛围。""应该改为：
+
+The courtroom was quiet, its walls lined with weathered wood and turmoil.
+
+The metal file box sat prominently in the corner, gleaming under the overhead light.",False,[[]],True,[],False,[[]],1,1,1,with a single sentence,"Make the new text conversational, using direct quotes to convey the words spoken by a character.","Dylan, a young lawyer.",5
+1,Dylan entered the courtroom.,[0],"Dylan stepped into the courtroom, noting the prominently displayed file box.",dst1,"The courtroom was quiet, its walls lined with ancient wood andしっ JMenuItem ""itura 木材，这里使用简单的现代词汇来表达房间的氛围。""应该改为：
+
+The courtroom was quiet, its walls lined with weathered wood and turmoil.
+
+The metal file box sat prominently in the corner, gleaming under the overhead light. Dylan stepped into the courtroom, noting the prominently displayed file box.","['Dylan entered the courtroom.', 'Dylan moved the stack of case files to the metal file box, which is also located in the courtroom.', 'Dylan told privately to Laura that the stack of case files is in the metal file box.', 'Laura entered the courtroom.', 'Laura told privately to Ian that the stack of case files is in the metal file box.', 'Laura moved the stack of case files to the leather briefcase, which is also located in the courtroom.']",False,1745872872.2076404,"
+* Dylan: To ensure the case files are properly stored.
+* Laura: To keep the location of the case files confidential.
+* Ian: To maintain order in the courtroom.
+* Hannah: To assist Dylan and Laura with their tasks.","The courtroom was quiet, its walls lined with ancient wood andしっ JMenuItem ""itura 木材，这里使用简单的现代词汇来表达房间的氛围。""应该改为：
+
+The courtroom was quiet, its walls lined with weathered wood and turmoil.
+
+The metal file box sat prominently in the corner, gleaming under the overhead light.",False,[[]],True,[],False,[[]],1,1,1,with a single sentence,"Make the new text conversational, using direct quotes to convey the words spoken by a character.","Dylan, a young lawyer.",5
+2,Dylan entered the courtroom.,[0],"Dylan entered the courtroom, his eyes immediately drawn to the gleaming metal file box in the corner.",dst1,"The courtroom was quiet, its walls lined with ancient wood andしっ JMenuItem ""itura 木材，这里使用简单的现代词汇来表达房间的氛围。""应该改为：
+
+The courtroom was quiet, its walls lined with weathered wood and turmoil.
+
+The metal file box sat prominently in the corner, gleaming under the overhead light. Dylan entered the courtroom, his eyes immediately drawn to the gleaming metal file box in the corner.","['Dylan entered the courtroom.', 'Dylan moved the stack of case files to the metal file box, which is also located in the courtroom.', 'Dylan told privately to Laura that the stack of case files is in the metal file box.', 'Laura entered the courtroom.', 'Laura told privately to Ian that the stack of case files is in the metal file box.', 'Laura moved the stack of case files to the leather briefcase, which is also located in the courtroom.']",False,1745872874.4197612,"
+* Dylan: To ensure the case files are properly stored.
+* Laura: To keep the location of the case files confidential.
+* Ian: To maintain order in the courtroom.
+* Hannah: To assist Dylan and Laura with their tasks.","The courtroom was quiet, its walls lined with ancient wood andしっ JMenuItem ""itura 木材，这里使用简单的现代词汇来表达房间的氛围。""应该改为：
+
+The courtroom was quiet, its walls lined with weathered wood and turmoil.
+
+The metal file box sat prominently in the corner, gleaming under the overhead light.",False,[[]],True,[],False,[[]],1,1,1,with a single sentence,"Make the new text conversational, using direct quotes to convey the words spoken by a character.","Dylan, a young lawyer.",5
+3,Dylan entered the courtroom.,[0],"Stepping into the courtroom, Dylan couldn't help but glance toward the corner where the file box rested.",dst1,"The courtroom was quiet, its walls lined with ancient wood andしっ JMenuItem ""itura 木材，这里使用简单的现代词汇来表达房间的氛围。""应该改为：
+
+The courtroom was quiet, its walls lined with weathered wood and turmoil.
+
+The metal file box sat prominently in the corner, gleaming under the overhead light. Stepping into the courtroom, Dylan couldn't help but glance toward the corner where the file box rested.","['Dylan entered the courtroom.', 'Dylan moved the stack of case files to the metal file box, which is also located in the courtroom.', 'Dylan told privately to Laura that the stack of case files is in the metal file box.', 'Laura entered the courtroom.', 'Laura told privately to Ian that the stack of case files is in the metal file box.', 'Laura moved the stack of case files to the leather briefcase, which is also located in the courtroom.']",False,1745872876.798806,"
+* Dylan: To ensure the case files are properly stored.
+* Laura: To keep the location of the case files confidential.
+* Ian: To maintain order in the courtroom.
+* Hannah: To assist Dylan and Laura with their tasks.","The courtroom was quiet, its walls lined with ancient wood andしっ JMenuItem ""itura 木材，这里使用简单的现代词汇来表达房间的氛围。""应该改为：
+
+The courtroom was quiet, its walls lined with weathered wood and turmoil.
+
+The metal file box sat prominently in the corner, gleaming under the overhead light.",False,[[]],True,[],False,[[]],1,1,1,with a single sentence,"Make the new text conversational, using direct quotes to convey the words spoken by a character.","Dylan, a young lawyer.",5
+4,Dylan entered the courtroom.,[0],"Entering the courtroom, Dylan's gaze fell on the shiny file box in the corner.",dst1,"The courtroom was quiet, its walls lined with ancient wood andしっ JMenuItem ""itura 木材，这里使用简单的现代词汇来表达房间的氛围。""应该改为：
+
+The courtroom was quiet, its walls lined with weathered wood and turmoil.
+
+The metal file box sat prominently in the corner, gleaming under the overhead light. Entering the courtroom, Dylan's gaze fell on the shiny file box in the corner.","['Dylan entered the courtroom.', 'Dylan moved the stack of case files to the metal file box, which is also located in the courtroom.', 'Dylan told privately to Laura that the stack of case files is in the metal file box.', 'Laura entered the courtroom.', 'Laura told privately to Ian that the stack of case files is in the metal file box.', 'Laura moved the stack of case files to the leather briefcase, which is also located in the courtroom.']",False,1745872878.91616,"
+* Dylan: To ensure the case files are properly stored.
+* Laura: To keep the location of the case files confidential.
+* Ian: To maintain order in the courtroom.
+* Hannah: To assist Dylan and Laura with their tasks.","The courtroom was quiet, its walls lined with ancient wood andしっ JMenuItem ""itura 木材，这里使用简单的现代词汇来表达房间的氛围。""应该改为：
+
+The courtroom was quiet, its walls lined with weathered wood and turmoil.
+
+The metal file box sat prominently in the corner, gleaming under the overhead light.",False,[[]],True,[],False,[[]],1,1,1,with a single sentence,"Make the new text conversational, using direct quotes to convey the words spoken by a character.","Dylan, a young lawyer.",5

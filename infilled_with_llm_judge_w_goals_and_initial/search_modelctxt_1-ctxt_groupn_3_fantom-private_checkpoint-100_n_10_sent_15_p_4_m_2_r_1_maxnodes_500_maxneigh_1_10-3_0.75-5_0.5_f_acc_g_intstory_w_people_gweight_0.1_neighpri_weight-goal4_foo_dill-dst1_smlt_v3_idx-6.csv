@@ -1,0 +1,36 @@
+,new_information,new_information_indices,next_story_step,infilling_grouping_type,accumulated_infilled_story,raw_story,next_story_step_accepted,time,characters_goals,story_context,is_story_surface_valid,possible_issues_surface_list,is_story_structure_valid,possible_issues_structure_list,is_adhoc_checks_valid,possible_issues_adhoc_checks_list,num_calls_llm_judge_surface,num_calls_llm_judge_structure,num_calls_llm_judge_adhoc,prompt_story_length,prompt_infilling_text_type,people_with_personas,num_tries_completions
+0,Ian entered the open-plan office.,[0],"Ian stepped into the illuminated office, where low hums of conversation filled the air, and zeroed in on Julia and Hannah.",dst1,"The open-plan office buzzed with low hums of conversation and the occasional clack of keyboards.阳光从窗户洒进来，照亮了开阔的办公空间。 Ian stepped into the illuminated office, where low hums of conversation filled the air, and zeroed in on Julia and Hannah.","['Ian entered the open-plan office.', 'Julia told privately to Hannah about the resource allocation.', 'Laura entered the open-plan office.', 'Julia entered the open-plan office.', 'Hannah told privately to Julia about the project milestones.']",False,1745875278.940234,"
+* Ian, to understand the project milestones and resource allocation.
+* Julia, to discuss the project milestones with Hannah.
+* Hannah, to update Julia on the project milestones.
+* Laura, to observe the current activities in the office.
+* Erin, not mentioned in the story.
+* Brian, not mentioned in the story.",The open-plan office buzzed with low hums of conversation and the occasional clack of keyboards.阳光从窗户洒进来，照亮了开阔的办公空间。,False,[[]],True,[],False,[[]],1,1,1,with a single sentence,"Make the new text conversational, using direct quotes to convey the words spoken by a character.","Ian, a detail-oriented project manager.",5
+1,Ian entered the open-plan office.,[0],"Ian entered the light-flooded office, silently assessing the distraction-prone yet industrious atmosphere, and found Julia and Hannah nearby.",dst1,"The open-plan office buzzed with low hums of conversation and the occasional clack of keyboards.阳光从窗户洒进来，照亮了开阔的办公空间。 Ian entered the light-flooded office, silently assessing the distraction-prone yet industrious atmosphere, and found Julia and Hannah nearby.","['Ian entered the open-plan office.', 'Julia told privately to Hannah about the resource allocation.', 'Laura entered the open-plan office.', 'Julia entered the open-plan office.', 'Hannah told privately to Julia about the project milestones.']",False,1745875287.0467064,"
+* Ian, to understand the project milestones and resource allocation.
+* Julia, to discuss the project milestones with Hannah.
+* Hannah, to update Julia on the project milestones.
+* Laura, to observe the current activities in the office.
+* Erin, not mentioned in the story.
+* Brian, not mentioned in the story.",The open-plan office buzzed with low hums of conversation and the occasional clack of keyboards.阳光从窗户洒进来，照亮了开阔的办公空间。,False,[[]],True,[],False,[[]],1,1,1,with a single sentence,"Make the new text conversational, using direct quotes to convey the words spoken by a character.","Ian, a detail-oriented project manager.",5
+2,Ian entered the open-plan office.,[0],"Ian edged into the sunlit office, his eyes scanning quickly for Julia and Hannah, already immersing himself in the office's energy.",dst1,"The open-plan office buzzed with low hums of conversation and the occasional clack of keyboards.阳光从窗户洒进来，照亮了开阔的办公空间。 Ian edged into the sunlit office, his eyes scanning quickly for Julia and Hannah, already immersing himself in the office's energy.","['Ian entered the open-plan office.', 'Julia told privately to Hannah about the resource allocation.', 'Laura entered the open-plan office.', 'Julia entered the open-plan office.', 'Hannah told privately to Julia about the project milestones.']",False,1745875288.7531843,"
+* Ian, to understand the project milestones and resource allocation.
+* Julia, to discuss the project milestones with Hannah.
+* Hannah, to update Julia on the project milestones.
+* Laura, to observe the current activities in the office.
+* Erin, not mentioned in the story.
+* Brian, not mentioned in the story.",The open-plan office buzzed with low hums of conversation and the occasional clack of keyboards.阳光从窗户洒进来，照亮了开阔的办公空间。,True,[],True,[],False,[[]],1,1,1,with a single sentence,"Make the new text conversational, using direct quotes to convey the words spoken by a character.","Ian, a detail-oriented project manager.",5
+3,Ian entered the open-plan office.,[0],"Ian strolled into the open office, sunlight streaming in and highlighting the busy scene, and scanned for Julia and Hannah.",dst1,"The open-plan office buzzed with low hums of conversation and the occasional clack of keyboards.阳光从窗户洒进来，照亮了开阔的办公空间。 Ian strolled into the open office, sunlight streaming in and highlighting the busy scene, and scanned for Julia and Hannah.","['Ian entered the open-plan office.', 'Julia told privately to Hannah about the resource allocation.', 'Laura entered the open-plan office.', 'Julia entered the open-plan office.', 'Hannah told privately to Julia about the project milestones.']",False,1745875296.7124383,"
+* Ian, to understand the project milestones and resource allocation.
+* Julia, to discuss the project milestones with Hannah.
+* Hannah, to update Julia on the project milestones.
+* Laura, to observe the current activities in the office.
+* Erin, not mentioned in the story.
+* Brian, not mentioned in the story.",The open-plan office buzzed with low hums of conversation and the occasional clack of keyboards.阳光从窗户洒进来，照亮了开阔的办公空间。,False,[[]],True,[],False,[[]],1,1,1,with a single sentence,"Make the new text conversational, using direct quotes to convey the words spoken by a character.","Ian, a detail-oriented project manager.",5
+4,Ian entered the open-plan office.,[0],"With the morning light bathed in the office, Ian moved about and spotted Julia and Hannah at the conference table.",dst1,"The open-plan office buzzed with low hums of conversation and the occasional clack of keyboards.阳光从窗户洒进来，照亮了开阔的办公空间。 With the morning light bathed in the office, Ian moved about and spotted Julia and Hannah at the conference table.","['Ian entered the open-plan office.', 'Julia told privately to Hannah about the resource allocation.', 'Laura entered the open-plan office.', 'Julia entered the open-plan office.', 'Hannah told privately to Julia about the project milestones.']",False,1745875304.4614663,"
+* Ian, to understand the project milestones and resource allocation.
+* Julia, to discuss the project milestones with Hannah.
+* Hannah, to update Julia on the project milestones.
+* Laura, to observe the current activities in the office.
+* Erin, not mentioned in the story.
+* Brian, not mentioned in the story.",The open-plan office buzzed with low hums of conversation and the occasional clack of keyboards.阳光从窗户洒进来，照亮了开阔的办公空间。,True,[],True,[],False,[[]],1,1,1,with a single sentence,"Make the new text conversational, using direct quotes to convey the words spoken by a character.","Ian, a detail-oriented project manager.",5

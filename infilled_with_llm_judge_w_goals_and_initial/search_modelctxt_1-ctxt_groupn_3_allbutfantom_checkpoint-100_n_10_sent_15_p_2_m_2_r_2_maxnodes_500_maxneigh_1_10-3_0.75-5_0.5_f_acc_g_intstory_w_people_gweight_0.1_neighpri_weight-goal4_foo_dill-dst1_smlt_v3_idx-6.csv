@@ -1,0 +1,36 @@
+,new_information,new_information_indices,next_story_step,infilling_grouping_type,accumulated_infilled_story,raw_story,next_story_step_accepted,time,characters_goals,story_context,is_story_surface_valid,possible_issues_surface_list,is_story_structure_valid,possible_issues_structure_list,is_adhoc_checks_valid,possible_issues_adhoc_checks_list,num_calls_llm_judge_surface,num_calls_llm_judge_structure,num_calls_llm_judge_adhoc,prompt_story_length,prompt_infilling_text_type,people_with_personas,num_tries_completions
+0,Hannah entered the gym.,[0],"As Hannah stepped into the gym, she could sense the quiet that enveloped the space.",dst1,"The gym安静地保持着白天的宁静,空气中弥漫着消毒水的气味。塑料存储箱静静地躺在健身房的一角。 As Hannah stepped into the gym, she could sense the quiet that enveloped the space.","['Hannah entered the gym.', 'Hannah told privately to Brian that Hannah is in the gym.', 'Hannah moved the pair of dumbbells to the plastic storage bin, which is also located in the gym.', 'Hannah told privately to Brian that the pair of dumbbells is in the plastic storage bin.', 'Hannah moved the pair of dumbbells to the locker room, leaving the plastic storage bin in its original location.']",False,1745873033.0752046,"
+* Brian: To keep track of Hannah's movements.
+* Hannah: To organize the gym equipment.
+* Erin: To find the dumbbells she needed for her workout.
+* Julia: To find the dumbbells she needed for her workout.
+* Ian: To find the dumbbells he needed for his workout.
+* Dylan: To find the dumbbells he needed for his workout.","The gym安静地保持着白天的宁静,空气中弥漫着消毒水的气味。塑料存储箱静静地躺在健身房的一角。",True,[],True,[],False,[[]],1,1,1,with up to two sentences,"Make the new text conversational, using direct quotes to convey the words spoken by a character.","Hannah, a personal trainer.",5
+1,Hannah entered the gym.,[0],"Quietly slipping into the gym, Hannah's first instinct was to gather the scattered weights for better use.",dst1,"The gym安静地保持着白天的宁静,空气中弥漫着消毒水的气味。塑料存储箱静静地躺在健身房的一角。 Quietly slipping into the gym, Hannah's first instinct was to gather the scattered weights for better use.","['Hannah entered the gym.', 'Hannah told privately to Brian that Hannah is in the gym.', 'Hannah moved the pair of dumbbells to the plastic storage bin, which is also located in the gym.', 'Hannah told privately to Brian that the pair of dumbbells is in the plastic storage bin.', 'Hannah moved the pair of dumbbells to the locker room, leaving the plastic storage bin in its original location.']",False,1745873035.071125,"
+* Brian: To keep track of Hannah's movements.
+* Hannah: To organize the gym equipment.
+* Erin: To find the dumbbells she needed for her workout.
+* Julia: To find the dumbbells she needed for her workout.
+* Ian: To find the dumbbells he needed for his workout.
+* Dylan: To find the dumbbells he needed for his workout.","The gym安静地保持着白天的宁静,空气中弥漫着消毒水的气味。塑料存储箱静静地躺在健身房的一角。",True,[],True,[],False,[[]],1,1,1,with up to two sentences,"Make the new text conversational, using direct quotes to convey the words spoken by a character.","Hannah, a personal trainer.",5
+2,Hannah entered the gym.,[0],"Hannah quietly made her way through the still gym, her eyes scanning the rows of equipment for any misplaced weights.",dst1,"The gym安静地保持着白天的宁静,空气中弥漫着消毒水的气味。塑料存储箱静静地躺在健身房的一角。 Hannah quietly made her way through the still gym, her eyes scanning the rows of equipment for any misplaced weights.","['Hannah entered the gym.', 'Hannah told privately to Brian that Hannah is in the gym.', 'Hannah moved the pair of dumbbells to the plastic storage bin, which is also located in the gym.', 'Hannah told privately to Brian that the pair of dumbbells is in the plastic storage bin.', 'Hannah moved the pair of dumbbells to the locker room, leaving the plastic storage bin in its original location.']",False,1745873037.730412,"
+* Brian: To keep track of Hannah's movements.
+* Hannah: To organize the gym equipment.
+* Erin: To find the dumbbells she needed for her workout.
+* Julia: To find the dumbbells she needed for her workout.
+* Ian: To find the dumbbells he needed for his workout.
+* Dylan: To find the dumbbells he needed for his workout.","The gym安静地保持着白天的宁静,空气中弥漫着消毒水的气味。塑料存储箱静静地躺在健身房的一角。",False,[[]],True,[],False,[[]],1,1,1,with up to two sentences,"Make the new text conversational, using direct quotes to convey the words spoken by a character.","Hannah, a personal trainer.",5
+3,Hannah entered the gym.,[0],Hannah's presence stirred the calm of the gym as she began her task of organizing the equipment.,dst1,"The gym安静地保持着白天的宁静,空气中弥漫着消毒水的气味。塑料存储箱静静地躺在健身房的一角。 Hannah's presence stirred the calm of the gym as she began her task of organizing the equipment.","['Hannah entered the gym.', 'Hannah told privately to Brian that Hannah is in the gym.', 'Hannah moved the pair of dumbbells to the plastic storage bin, which is also located in the gym.', 'Hannah told privately to Brian that the pair of dumbbells is in the plastic storage bin.', 'Hannah moved the pair of dumbbells to the locker room, leaving the plastic storage bin in its original location.']",False,1745873039.7651432,"
+* Brian: To keep track of Hannah's movements.
+* Hannah: To organize the gym equipment.
+* Erin: To find the dumbbells she needed for her workout.
+* Julia: To find the dumbbells she needed for her workout.
+* Ian: To find the dumbbells he needed for his workout.
+* Dylan: To find the dumbbells he needed for his workout.","The gym安静地保持着白天的宁静,空气中弥漫着消毒水的气味。塑料存储箱静静地躺在健身房的一角。",True,[],True,[],False,[[]],1,1,1,with up to two sentences,"Make the new text conversational, using direct quotes to convey the words spoken by a character.","Hannah, a personal trainer.",5
+4,Hannah entered the gym.,[0],"With a determined look, Hannah entered the gym, her feet catching the scent of freshly cleaned floors.",dst1,"The gym安静地保持着白天的宁静,空气中弥漫着消毒水的气味。塑料存储箱静静地躺在健身房的一角。 With a determined look, Hannah entered the gym, her feet catching the scent of freshly cleaned floors.","['Hannah entered the gym.', 'Hannah told privately to Brian that Hannah is in the gym.', 'Hannah moved the pair of dumbbells to the plastic storage bin, which is also located in the gym.', 'Hannah told privately to Brian that the pair of dumbbells is in the plastic storage bin.', 'Hannah moved the pair of dumbbells to the locker room, leaving the plastic storage bin in its original location.']",False,1745873041.822824,"
+* Brian: To keep track of Hannah's movements.
+* Hannah: To organize the gym equipment.
+* Erin: To find the dumbbells she needed for her workout.
+* Julia: To find the dumbbells she needed for her workout.
+* Ian: To find the dumbbells he needed for his workout.
+* Dylan: To find the dumbbells he needed for his workout.","The gym安静地保持着白天的宁静,空气中弥漫着消毒水的气味。塑料存储箱静静地躺在健身房的一角。",False,[[]],True,[],False,[[]],1,1,1,with up to two sentences,"Make the new text conversational, using direct quotes to convey the words spoken by a character.","Hannah, a personal trainer.",5

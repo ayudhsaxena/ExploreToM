@@ -1,0 +1,56 @@
+,new_information,new_information_indices,next_story_step,infilling_grouping_type,accumulated_infilled_story,raw_story,next_story_step_accepted,time,characters_goals,story_context,is_story_surface_valid,possible_issues_surface_list,is_story_structure_valid,possible_issues_structure_list,is_adhoc_checks_valid,possible_issues_adhoc_checks_list,num_calls_llm_judge_surface,num_calls_llm_judge_structure,num_calls_llm_judge_adhoc,prompt_story_length,prompt_infilling_text_type,people_with_personas,num_tries_completions
+0,Erin told privately to Kevin about the witness preparation.,[0],"Erin shared with Kevin that Fiona had finished the witness prep, while he listened from afar.",dst1,"The waiting room was quiet, with a single chair vacant. Across the hallway, the courtroom doors stood open, revealing an empty bench. Erin shared with Kevin that Fiona had finished the witness prep, while he listened from afar.","['Erin told privately to Kevin about the witness preparation.', 'Erin entered the waiting room.', 'Kevin entered the courtroom.', 'Kevin moved the file folder to the cardboard box, which is also located in the courtroom.', 'Erin told privately to Kevin that Erin is in the waiting room.', 'Kevin told privately to Erin that the file folder is in the courtroom.', 'Kevin told privately to Erin that the file folder is in the cardboard box.', 'Kevin moved the file folder to the waiting room, leaving the cardboard box in its original location.', 'Kevin moved the file folder to the courtroom.']",False,1745877842.6855624,"
+* Kevin, a stern judge: Ensure the file folder is safely stored where needed.
+* Erin, a meticulous court clerk: Confirm the file folder's location with Kevin.
+* Fiona, a diligent prosecutor: Prepare for witness appearances.
+* Julia, a calm defense attorney: Gather information about the case.
+
+CHARACTERS GOALS: 
+* Kevin: Ensure the file folder is safely stored where needed.
+* Erin: Confirm the file folder's location with Kevin.
+* Fiona: Prepare for witness appearances.
+* Julia: Gather information about the case.","The waiting room was quiet, with a single chair vacant. Across the hallway, the courtroom doors stood open, revealing an empty bench.",False,[[]],True,[],False,[[]],1,1,1,with a single sentence,"Make the new text be declarative, without including conversations.","Kevin, a stern judge. Erin, a meticulous court clerk.",5
+1,Erin told privately to Kevin about the witness preparation.,[0],"In a quiet tone, Erin informed Kevin that Fiona finished the witness prep, even though he wasn't in the room.",dst1,"The waiting room was quiet, with a single chair vacant. Across the hallway, the courtroom doors stood open, revealing an empty bench. In a quiet tone, Erin informed Kevin that Fiona finished the witness prep, even though he wasn't in the room.","['Erin told privately to Kevin about the witness preparation.', 'Erin entered the waiting room.', 'Kevin entered the courtroom.', 'Kevin moved the file folder to the cardboard box, which is also located in the courtroom.', 'Erin told privately to Kevin that Erin is in the waiting room.', 'Kevin told privately to Erin that the file folder is in the courtroom.', 'Kevin told privately to Erin that the file folder is in the cardboard box.', 'Kevin moved the file folder to the waiting room, leaving the cardboard box in its original location.', 'Kevin moved the file folder to the courtroom.']",False,1745877844.6646914,"
+* Kevin, a stern judge: Ensure the file folder is safely stored where needed.
+* Erin, a meticulous court clerk: Confirm the file folder's location with Kevin.
+* Fiona, a diligent prosecutor: Prepare for witness appearances.
+* Julia, a calm defense attorney: Gather information about the case.
+
+CHARACTERS GOALS: 
+* Kevin: Ensure the file folder is safely stored where needed.
+* Erin: Confirm the file folder's location with Kevin.
+* Fiona: Prepare for witness appearances.
+* Julia: Gather information about the case.","The waiting room was quiet, with a single chair vacant. Across the hallway, the courtroom doors stood open, revealing an empty bench.",True,[],True,[],False,[[]],1,1,1,with a single sentence,"Make the new text be declarative, without including conversations.","Kevin, a stern judge. Erin, a meticulous court clerk.",5
+2,Erin told privately to Kevin about the witness preparation.,[0],"Fiona completed the prep, and Erin told Kevin in a hushed voice, ensuring the judge was unaware.",dst1,"The waiting room was quiet, with a single chair vacant. Across the hallway, the courtroom doors stood open, revealing an empty bench. Fiona completed the prep, and Erin told Kevin in a hushed voice, ensuring the judge was unaware.","['Erin told privately to Kevin about the witness preparation.', 'Erin entered the waiting room.', 'Kevin entered the courtroom.', 'Kevin moved the file folder to the cardboard box, which is also located in the courtroom.', 'Erin told privately to Kevin that Erin is in the waiting room.', 'Kevin told privately to Erin that the file folder is in the courtroom.', 'Kevin told privately to Erin that the file folder is in the cardboard box.', 'Kevin moved the file folder to the waiting room, leaving the cardboard box in its original location.', 'Kevin moved the file folder to the courtroom.']",False,1745877851.2547886,"
+* Kevin, a stern judge: Ensure the file folder is safely stored where needed.
+* Erin, a meticulous court clerk: Confirm the file folder's location with Kevin.
+* Fiona, a diligent prosecutor: Prepare for witness appearances.
+* Julia, a calm defense attorney: Gather information about the case.
+
+CHARACTERS GOALS: 
+* Kevin: Ensure the file folder is safely stored where needed.
+* Erin: Confirm the file folder's location with Kevin.
+* Fiona: Prepare for witness appearances.
+* Julia: Gather information about the case.","The waiting room was quiet, with a single chair vacant. Across the hallway, the courtroom doors stood open, revealing an empty bench.",False,[[]],True,[],False,[[]],1,1,1,with a single sentence,"Make the new text be declarative, without including conversations.","Kevin, a stern judge. Erin, a meticulous court clerk.",5
+3,Erin told privately to Kevin about the witness preparation.,[0],"Gently, Erin communicated to Kevin that Fiona had wrapped up the witness prep, keeping him out of sight.",dst1,"The waiting room was quiet, with a single chair vacant. Across the hallway, the courtroom doors stood open, revealing an empty bench. Gently, Erin communicated to Kevin that Fiona had wrapped up the witness prep, keeping him out of sight.","['Erin told privately to Kevin about the witness preparation.', 'Erin entered the waiting room.', 'Kevin entered the courtroom.', 'Kevin moved the file folder to the cardboard box, which is also located in the courtroom.', 'Erin told privately to Kevin that Erin is in the waiting room.', 'Kevin told privately to Erin that the file folder is in the courtroom.', 'Kevin told privately to Erin that the file folder is in the cardboard box.', 'Kevin moved the file folder to the waiting room, leaving the cardboard box in its original location.', 'Kevin moved the file folder to the courtroom.']",False,1745877858.7418194,"
+* Kevin, a stern judge: Ensure the file folder is safely stored where needed.
+* Erin, a meticulous court clerk: Confirm the file folder's location with Kevin.
+* Fiona, a diligent prosecutor: Prepare for witness appearances.
+* Julia, a calm defense attorney: Gather information about the case.
+
+CHARACTERS GOALS: 
+* Kevin: Ensure the file folder is safely stored where needed.
+* Erin: Confirm the file folder's location with Kevin.
+* Fiona: Prepare for witness appearances.
+* Julia: Gather information about the case.","The waiting room was quiet, with a single chair vacant. Across the hallway, the courtroom doors stood open, revealing an empty bench.",True,[],True,[],False,[[]],1,1,1,with a single sentence,"Make the new text be declarative, without including conversations.","Kevin, a stern judge. Erin, a meticulous court clerk.",5
+4,Erin told privately to Kevin about the witness preparation.,[0],"Erin whispered to Kevin that Fiona had completed the witness prep, though he wasn't present to see it.",dst1,"The waiting room was quiet, with a single chair vacant. Across the hallway, the courtroom doors stood open, revealing an empty bench. Erin whispered to Kevin that Fiona had completed the witness prep, though he wasn't present to see it.","['Erin told privately to Kevin about the witness preparation.', 'Erin entered the waiting room.', 'Kevin entered the courtroom.', 'Kevin moved the file folder to the cardboard box, which is also located in the courtroom.', 'Erin told privately to Kevin that Erin is in the waiting room.', 'Kevin told privately to Erin that the file folder is in the courtroom.', 'Kevin told privately to Erin that the file folder is in the cardboard box.', 'Kevin moved the file folder to the waiting room, leaving the cardboard box in its original location.', 'Kevin moved the file folder to the courtroom.']",False,1745877872.362638,"
+* Kevin, a stern judge: Ensure the file folder is safely stored where needed.
+* Erin, a meticulous court clerk: Confirm the file folder's location with Kevin.
+* Fiona, a diligent prosecutor: Prepare for witness appearances.
+* Julia, a calm defense attorney: Gather information about the case.
+
+CHARACTERS GOALS: 
+* Kevin: Ensure the file folder is safely stored where needed.
+* Erin: Confirm the file folder's location with Kevin.
+* Fiona: Prepare for witness appearances.
+* Julia: Gather information about the case.","The waiting room was quiet, with a single chair vacant. Across the hallway, the courtroom doors stood open, revealing an empty bench.",True,[],False,"[[('* kevin heard about the witness preparation: ', 'unsure')], [('* erin heard about the witness preparation: ', 'unsure')]]",False,[[]],1,4,1,with a single sentence,"Make the new text be declarative, without including conversations.","Kevin, a stern judge. Erin, a meticulous court clerk.",5

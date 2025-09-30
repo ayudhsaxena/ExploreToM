@@ -12,6 +12,8 @@ import json
 import openai
 import pandas as pd
 from belief_tracker import QuestionGenerator
+import random
+from xml_parser import XMLParser
 
 
 def _get_model_shortname(model_name):
@@ -30,7 +32,16 @@ def _get_model_shortname(model_name):
 
 
 class ModelCallHandler:
-    def __init__(self, model_name, model_access_method, lora_model_path=None):
+    REASONING_PROMPT = """You are a helpful assistant. Before answering, think step-by-step and reason about the question within the <reasoning> tags. After reasoning, provide your answer within the <response> tags. Finally, keep the answer short, only as much as required or asked in the question.
+Answer in the following format:   
+<reasoning>
+...
+</reasoning>
+<response>
+...
+</response>
+    '"""
+    def __init__(self, model_name, model_access_method, lora_model_path=None, port=8000):
         self.model_name = model_name
         self.model_shortname = _get_model_shortname(model_name)
         self.model_access_method = model_access_method
@@ -52,7 +63,7 @@ class ModelCallHandler:
 
         if model_access_method == "vllm-api":
             assert ModelCallHandler.is_vllm_api_available()
-            self.load_vllm_api_client()
+            self.load_vllm_api_client(port=port)
         if model_access_method == "openai-azure-api":
             self.load_openai_azure_api_client()
         if model_access_method == "openai-api":
@@ -67,7 +78,7 @@ class ModelCallHandler:
     @staticmethod
     def is_vllm_api_available():
         import requests
-
+        
         try:
             output = requests.get("http://0.0.0.0:8000")
             assert (
@@ -109,11 +120,11 @@ class ModelCallHandler:
         self.tokenizer = AutoTokenizer.from_pretrained(self.model_name)
         self.tokenizer.pad_token = self.tokenizer.eos_token
 
-    def load_vllm_api_client(self):
+    def load_vllm_api_client(self, port=8000):
         from openai import OpenAI
 
         openai_api_key = "EMPTY"
-        openai_api_base = "http://localhost:8000/v1"
+        openai_api_base = f"http://localhost:{port}/v1"
         self.client = OpenAI(
             api_key=openai_api_key,
             base_url=openai_api_base,
@@ -134,11 +145,10 @@ class ModelCallHandler:
         from openai import OpenAI
 
         OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY")
-        OPENAI_API_ORGANIZATION = os.environ.get("OPENAI_API_ORGANIZATION")
-        OPENAI_API_PROJECT = os.environ.get("OPENAI_API_PROJECT")
+        # OPENAI_API_ORGANIZATION = os.environ.get("OPENAI_API_ORGANIZATION")
+        # OPENAI_API_PROJECT = os.environ.get("OPENAI_API_PROJECT")
         self.client = OpenAI(
-            organization=OPENAI_API_ORGANIZATION,
-            project=OPENAI_API_PROJECT,
+            api_key=OPENAI_API_KEY,
         )
 
     def load_huggingface_model_4bit(self):
@@ -243,6 +253,7 @@ class ModelCallHandler:
         top_p=1.0,
         temperature=1.0,
         system_prompt=None,
+        use_reasoning_prompt=False,
         **kwargs,
     ):
 
@@ -256,8 +267,11 @@ class ModelCallHandler:
 
         # 2. include system prompt (except for o1-preview, that does not allow it)
         if system_prompt is None:
+            system_msg = "You are a helpful assistant."
+            if use_reasoning_prompt:
+                system_msg = self.REASONING_PROMPT
             message_list = [
-                {"role": "system", "content": "You are a helpful assistant."}
+                {"role": "system", "content": system_msg}
             ] + message_list
         elif not self.model_name.startswith("o1-"):
             message_list = [{"role": "system", "content": system_prompt}] + message_list
@@ -316,8 +330,12 @@ Does it mention the person knows about each of the following topics?
 Include the itemized questions and do not add any extra text. Answer all items following the format.
 """
 
-    def __init__(self, model_call_handler):
+    def __init__(self, model_call_handler, use_reasoning_prompt):
         self.model_call_handler = model_call_handler
+        self.use_reasoning_prompt = use_reasoning_prompt
+        if self.use_reasoning_prompt:
+            self.parser = XMLParser(fields=["reasoning", "response"])
+        
 
     def verify_answer_to_question(self, answer, model_response, num_tries=1):
         if isinstance(answer, str):
@@ -351,7 +369,7 @@ Include the itemized questions and do not add any extra text. Answer all items f
 
                 output = self.model_call_handler.verify_using_llm_as_judge(
                     parsed_fields,
-                    ModelEvaluator.CHECK_ANSWERS_PROMPT,
+                    ModelAnswerEvaluator.CHECK_ANSWERS_PROMPT,
                     llm_judge_prompt_answers,
                 )
                 output_list.append(output)
@@ -361,15 +379,19 @@ Include the itemized questions and do not add any extra text. Answer all items f
         else:
             assert False, "Not Implemented"
 
-    def evaluate_question(self, story, question, expected_answer, num_tries=1):
+    def evaluate_question(self, story, question, expected_answer, num_tries=1, max_tokens=40):
         model_response, tokens_used = self.model_call_handler.call_model(
             self.FULL_PROMPT.format(story=story, question=question),
-            max_tokens=40,
+            max_tokens=max_tokens,
             top_p=1.0,
             temperature=0.0,
+            use_reasoning_prompt=self.use_reasoning_prompt,
         )
         model_response = model_response.lower()
-
+        if self.use_reasoning_prompt:
+            raw_response = model_response
+            parsed_response = self.parser.parse(model_response).response
+            model_response = parsed_response if parsed_response else raw_response
         response = {
             "story": story,
             "model_response": model_response,
@@ -379,6 +401,10 @@ Include the itemized questions and do not add any extra text. Answer all items f
                 expected_answer, model_response, num_tries=num_tries
             ),
         }
+        if self.use_reasoning_prompt:
+            response["raw_response"] = raw_response
+        
+
         return response, tokens_used
 
     def evaluate_story(
@@ -411,24 +437,29 @@ Include the itemized questions and do not add any extra text. Answer all items f
             all_tokens_used += tokens_used
         return responses, all_tokens_used
 
-    def evaluate_file(self, df, output_filename_evaluated):
+    def evaluate_file(self, df, output_filename_evaluated, max_tokens=40):
         if os.path.exists(output_filename_evaluated):
             return pd.read_csv(output_filename_evaluated, index_col=0)
-        model_response, is_answer_correct = [], []
+        model_response, is_answer_correct, raw_response = [], [], []
         start_time = time.time()
         ctr = 0
         for i, row in df.iterrows():
             oupu, _ = self.evaluate_question(
-                row["story"], row["question"], row["expected_answer"], num_tries=1
+                row["story"], row["question"], row["expected_answer"], num_tries=1, max_tokens=max_tokens
             )
             model_response.append(oupu["model_response"])
             is_answer_correct.append(oupu["is_correct"])
+            if self.use_reasoning_prompt:
+                raw_response.append(oupu["raw_response"])
+
 
             if ctr % 100 == 0:
                 print("Done", ctr, len(df), time.time() - start_time)
             ctr += 1
         df["model_response"] = model_response
         df["is_answer_correct"] = is_answer_correct
+        if self.use_reasoning_prompt:
+            df["raw_response"] = raw_response
         df.to_csv(output_filename_evaluated)
         return df
 

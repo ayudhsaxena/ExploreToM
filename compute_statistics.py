@@ -57,9 +57,11 @@ ALL_IDENTIFIER_PARAMS_OF_SETTING_WITHOUT_PMR = [  # PMR = people, movement, room
 ]
 
 MODEL_LIST = [
-    "meta-llama/Meta-Llama-3.1-70B-Instruct",
-    "gpt-4o",
-    "mistralai/Mixtral-8x7B-Instruct-v0.1",
+    # "meta-llama/Meta-Llama-3.1-70B-Instruct",
+    # "gpt-4o",
+    # "mistralai/Mixtral-8x7B-Instruct-v0.1",
+    "/data/user_data/ayudhs/textarena/verifiers/outputs/textarena_checkpoint-200_TruthAndDeception-v0_2025-04-06_01-44-43/checkpoint-100"
+
 ]
 
 # this is used to force an order between action sets when printing a results table
@@ -128,6 +130,7 @@ def dump_all_story_structures(
 
     raw_dataset_list = []
     df_list = []
+    import ipdb; ipdb.set_trace()
     for filename in os.listdir(logs_directory):
         if "asymmetric" in filename and skip_asymmetric:
             continue
@@ -1150,7 +1153,7 @@ if __name__ == "__main__":
 
     NUM_STORIES_CONST = 10
     BUDGET = 50
-    logs_directory = "logs_debug_dec4_fixed_restrictions"
+    logs_directory = "logs"
 
     os.makedirs("analyses", exist_ok=True)
     os.makedirs("stats_analyses", exist_ok=True)
@@ -1208,7 +1211,7 @@ if __name__ == "__main__":
                 df_dict[model_name][search_or_baseline] = {}
             df_dict[model_name][search_or_baseline][only_verified_cases] = df
     print("Available Models", df_dict.keys())
-
+    import ipdb; ipdb.set_trace();
     # 0. Create/load infilled stories file
     model_shortname = _get_model_shortname(args.model_name)
     infilled_filename = (
@@ -1222,7 +1225,7 @@ if __name__ == "__main__":
             if NUM_STORIES_CONST > 0
             else [model_shortname],
             ["_fanlike", "_v2"],
-            "infilled_with_llm_judge_w_goals_and_initial_debug_dec4_fixed_restrictions",
+            "infilled_with_llm_judge_w_goals_and_initial",
             infilled_filename,
         )
         infilled_filename2 = f"analyses/infilled_dec4_all_{model_shortname}_n_{NUM_STORIES_CONST}_fantom_like_data.csv"
@@ -1231,7 +1234,7 @@ if __name__ == "__main__":
             if NUM_STORIES_CONST > 0
             else [model_shortname],
             ["_v2"],
-            "infilled_with_llm_judge_w_goals_and_initial_debug_dec4_fixed_restrictions",
+            "infilled_with_llm_judge_w_goals_and_initial",
             infilled_filename2,
         )
 

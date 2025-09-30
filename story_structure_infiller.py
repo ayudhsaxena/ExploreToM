@@ -1210,7 +1210,7 @@ if __name__ == "__main__":
             model_call_handler, sample_all_next_step_completions_simultaneously=True
         )
     full_infiller.main(
-        logs_directory="logs_debug_dec4_fixed_restrictions",
+        logs_directory="logs",
         NUM_STORIES=args.num_stories_total,
         NUM_PARALLEL=NUM_PARALLEL,
         parallel_idx=args.i,

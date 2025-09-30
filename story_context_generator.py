@@ -19,6 +19,7 @@ from utils import (
     _parse_fields,
 )
 from cached_prompt_outputs import PROMPT_OUTPUT_CACHE
+from tqdm import tqdm
 
 
 class StoryContextGenerator:
@@ -34,7 +35,7 @@ Follow the format and make the descriptions as short as possible. Do not include
 
     PROMPT_STORY_CONTEXT = """Suggest a short context where {num_people} people are together in a room. It should be at most two sentences long, and they should be able to observe each other. Later in the story, characters are going to move around and store objects, so your context should be plausible under those constraints. Do not explicitly include that they can all see each other, it should be clear from context. The room could be in a house, work environment, etc.
 
-Here's an example for three people. Follow the same format.
+Here's an example for three people. FOLLOW THE SAME FORMAT AS GIVEN BELOW. IT SHOULD HAVE THE FIELDS LIKE "LIST CHARACTERS' NAMES:", "LIST {num_containers} REASONABLE OPAQUE CONTAINERS THAT COULD CONTAIN THIS OBJECT:" etc.
 
 LIST CHARACTERS' NAMES:
 1. Emily, a meticulous office manager.
@@ -96,9 +97,9 @@ Include the itemized questions and do not add any extra text. Answer all items f
         if prompt_output_cache_key in PROMPT_OUTPUT_CACHE:
             model_output = PROMPT_OUTPUT_CACHE[prompt_output_cache_key]
         else:
-            assert (
-                False
-            ), "We should already have this cached for the models used in the paper (comment this otherwise)."
+            # assert (
+            #     False
+            # ), "We should already have this cached for the models used in the paper (comment this otherwise)."
             model_output, tokens_used = self.model_call_handler.call_model(
                 prompt_list_request, **kwargs
             )
@@ -345,7 +346,7 @@ STATE CHANGE: Decaling laptop with blue tribal stickers
 PARSED ACTION WITH SUBJECT: <person> decaled the <object> with blue tribal stickers.
 RESULTING STATE OF THE OBJECT: is decaled with blue tribal stickers
 
-Respect the format shown and do not add any extra text before or as explanation. Include responses to all fields.
+Respect the format shown and do not add any extra text before or as explanation. Include responses to all fields. FOLLOW THE FORMAT AS ABOVE. THAT IS IT SHOULD HAVE FIELDS LIKE "OBJECT NAME:", "STATE CHANGE:", "PARSED ACTION WITH SUBJECT:" etc.
 
 OBJECT NAME: {object_name}
 STATE CHANGE: {state_change}
@@ -408,7 +409,7 @@ RESULTING STATE OF THE OBJECT:"""
                 STATE_UPDATE_DESIDERATA
             )
 
-            for i in range(len(model_generated_context_dict_list)):
+            for i in tqdm(range(len(model_generated_context_dict_list))):
                 story_context = model_generated_context_dict_list[i]["story_context"]
                 object_name = model_generated_context_dict_list[i]["objects"][0]
 

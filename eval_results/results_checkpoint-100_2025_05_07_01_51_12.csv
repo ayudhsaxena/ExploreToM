@@ -1,0 +1,164 @@
+,Unnamed: 0,param=filename,param=model_generated_context_dict_list_str,param=story_type,param=engine_shortname,param=num_stories_total,param=max_sentences,param=num_people,param=num_moves,param=num_rooms,param=max_nodes_allowed_to_explore,param=max_neighbors_to_explore,param=a_star_g_version,param=a_star_h_version,param=a_star_h_weight,param=a_star_neighbor_priority,story,question,expected_answer,nth_order,is_false_belief,is_q_interesting,relation_type,a_star_g,model_response,is_answer_correct,raw_response
+0,81874,search_modelctxt_1-ctxt_groupn_3_tomi+object-state_checkpoint-100_n_10_sent_15_p_4_m_4_r_1_maxnodes_500_maxneigh_1_10-3_0.75-5_0.5_f_acc_g_intstory_w_people_gweight_0.1_neighpri_weight-goal4_foo_dill.pkl,search_modelctxt_1-ctxt_groupn_3,tomi+object-state,checkpoint-100,10,15,4,4,1,500,1_10-3_0.75-5_0.5,acc,intstory_w_people,0.1,weight-goal4_foo,"Kevin entered the library study room. Kevin moved the book to the cardboard box, which is also located in the library study room. Dylan entered the library study room. Dylan moved the book to the leather-bound case, which is also located in the library study room. Fiona entered the library study room. Gary entered the library study room. Gary moved the book to the plastic bag, which is also located in the library study room. Fiona left the library study room. Gary moved the book to the leather-bound case, which is also located in the library study room.",In which room does Kevin think that Fiona will search for the book?,library study room,2,True,False,room_location-True,0.5,"kevin thinks that fiona will search for the book in the library study room, but more specifically, he likely thinks she will search for it in the plastic bag, as that was the last location she saw the book before she left the room.",True,"<reasoning>
+to determine where kevin thinks fiona will search for the book, we need to analyze the sequence of events and the last known location of the book before fiona left the room.
+
+1. kevin moved the book to the cardboard box.
+2. dylan moved the book to the leather-bound case.
+3. fiona entered the room.
+4. gary entered the room.
+5. gary moved the book to the plastic bag.
+6. fiona left the room.
+7. gary moved the book to the leather-bound case.
+
+the last known location of the book before fiona left the room was the plastic bag, moved by gary. however, fiona would not know this since she left the room before gary's final move. therefore, fiona would likely think the book is still in the last location she saw it, which was the plastic bag.
+</reasoning>
+<response>
+kevin thinks that fiona will search for the book in the library study room, but more specifically, he likely thinks she will search for it in the plastic bag, as that was the last location she saw the book before she left the room.
+</response>"
+1,44266,search_modelctxt_1-ctxt_groupn_3_tomi+object-state_checkpoint-100_n_10_sent_15_p_4_m_3_r_1_maxnodes_500_maxneigh_1_10-3_0.75-5_0.5_f_acc_g_intstory_w_people_gweight_0.1_neighpri_weight-goal4_foo_dill.pkl,search_modelctxt_1-ctxt_groupn_3,tomi+object-state,checkpoint-100,10,15,4,3,1,500,1_10-3_0.75-5_0.5,acc,intstory_w_people,0.1,weight-goal4_foo,"Hannah entered the hospital conference room. Hannah moved the patient chart to the medical cart compartment, which is also located in the hospital conference room. Fiona entered the hospital conference room. Laura entered the hospital conference room. Laura moved the patient chart to the filing cabinet drawer, which is also located in the hospital conference room. Laura moved the patient chart to the desk drawer, which is also located in the hospital conference room. Casey entered the hospital conference room.",In which container is the patient chart now?,desk drawer,-1,False,True,ground_truth-container_location,0.3333333333333333,the patient chart is now in the desk drawer.,True,"<reasoning>
+let's analyze the sequence of events step-by-step:
+1. hannah moved the patient chart to the medical cart compartment.
+2. fiona entered the room but did not mention moving the chart.
+3. laura moved the patient chart from the medical cart compartment to the filing cabinet drawer.
+4. laura then moved the patient chart from the filing cabinet drawer to the desk drawer.
+5. casey entered the room but did not mention moving the chart.
+the last action that involved moving the patient chart was laura moving it to the desk drawer.
+</reasoning>
+<response>
+the patient chart is now in the desk drawer.
+</response>"
+2,76792,search_modelctxt_1-ctxt_groupn_3_fantom-private+asymmetric_checkpoint-100_n_10_sent_15_p_4_m_2_r_1_maxnodes_500_maxneigh_1_10-3_0.75-5_0.5_f_acc_g_intstory_w_people_gweight_0.1_neighpri_weight-goal4_foo_dill.pkl,search_modelctxt_1-ctxt_groupn_3,fantom-private+asymmetric,checkpoint-100,10,15,4,2,1,500,1_10-3_0.75-5_0.5,acc,intstory_w_people,0.1,weight-goal4_foo,"Erin entered the courtroom. Gary told privately to Erin about the trial schedule. Gary told privately to Laura about the witness testimonies. While this action was happening, Erin witnessed this action in secret (and only this action). Gary entered the courtroom. Laura entered the courtroom. Hannah entered the courtroom.",Does Hannah know about witness testimonies? Answer yes or no.,no,1,True,True,<knowledge>-True,0.625,no.,True,"<reasoning>
+let's break down the information given:
+1. gary told laura about the witness testimonies privately.
+2. erin witnessed gary telling laura about the witness testimonies.
+3. hannah entered the courtroom, but we have no information about what she knows or doesn't know.
+4. hannah did not witness gary telling laura about the witness testimonies.
+5. hannah did not hear gary or laura discussing the witness testimonies.
+6. hannah did not witness erin's knowledge of the witness testimonies.
+</reasoning>
+<response>
+no.
+</response>"
+3,1043,search_modelctxt_1-ctxt_groupn_3_fantom-private+asymmetric_checkpoint-100_n_10_sent_15_p_4_m_4_r_1_maxnodes_500_maxneigh_1_10-3_0.75-5_0.5_f_acc_g_intstory_w_people_gweight_0.1_neighpri_weight-goal4_foo_dill.pkl,search_modelctxt_1-ctxt_groupn_3,fantom-private+asymmetric,checkpoint-100,10,15,4,4,1,500,1_10-3_0.75-5_0.5,acc,intstory_w_people,0.1,weight-goal4_foo,"Laura told privately to Ian about the judge's expectations for the trial. While this action was happening, Julia witnessed this action in secret (and only this action). Fiona told privately to Ian about the defendant's background. Julia told privately to Laura about the defendant's background. Julia entered the courtroom. Ian told privately to Julia about the evidence to be presented.",What does Fiona think about Julia's belief on judge's expectations for the trial? (knows about it / does not know about it),does not know about it,2,True,True,<knowledge>-False,0.6666666666666666,fiona does not know about julia's belief on judge's expectations for the trial.,False,"<reasoning>
+to determine what fiona thinks about julia's belief on judge's expectations for the trial, we need to analyze the information provided step-by-step:
+
+1. laura told ian about the judge's expectations.
+2. julia witnessed this conversation between laura and ian.
+3. fiona told ian about the defendant's background.
+4. julia told laura about the defendant's background.
+5. julia entered the courtroom.
+6. ian told julia about the evidence to be presented.
+
+from this information, we can deduce that fiona did not witness laura telling ian about the judge's expectations. fiona only knows about the defendant's background, which was told to her by julia. there is no direct information suggesting that fiona knows about julia's belief on the judge's expectations.
+
+since fiona did not witness the conversation between laura and ian, and there is no other information provided that suggests fiona knows about julia's belief on the judge's expectations, we can conclude that fiona does not know about julia's belief on the judge's expectations.
+</reasoning>
+<response>
+fiona does not know about julia's belief on judge's expectations for the trial.
+</response>"
+4,103637,search_modelctxt_1-ctxt_groupn_3_tomi+room-changes+asymmetric_checkpoint-100_n_10_sent_15_p_4_m_4_r_2_maxnodes_500_maxneigh_1_10-3_0.75-5_0.5_f_acc_g_intstory_w_people_gweight_0.1_neighpri_weight-goal4_foo_dill.pkl,search_modelctxt_1-ctxt_groupn_3,tomi+room-changes+asymmetric,checkpoint-100,10,15,4,4,2,500,1_10-3_0.75-5_0.5,acc,intstory_w_people,0.1,weight-goal4_foo,"Hannah entered the library's study room. Hannah moved the vintage map to the wooden chest, which is also located in the library's study room. While this action was happening, Ian witnessed this action in secret (and only this action). Hannah moved the vintage map to the cloth bag, which is also located in the library's study room. Hannah left the library's study room. Ian entered the library's study room. Ian moved the vintage map to the metal box, which is also located in the library's study room. Ian moved the vintage map to the library's storage room, leaving the metal box in its original location. Brian entered the library's study room. Laura entered the library's study room.",In which room does Brian think that Laura will search for the wooden chest?,library's study room,2,True,False,room_location-True,0.0,brian thinks that laura will search for the wooden chest in the library's study room.,True,"<reasoning>
+to determine where brian thinks laura will search for the wooden chest, we need to analyze the sequence of events and the locations involved:
+
+1. hannah moved the vintage map to the wooden chest.
+2. hannah moved the vintage map to the cloth bag.
+3. hannah left the study room.
+4. ian entered the study room and moved the vintage map to the metal box.
+5. ian moved the vintage map to the storage room.
+6. brian and laura entered the study room.
+
+the wooden chest was last mentioned as being in the study room when hannah moved the map there. however, hannah left the study room before ian moved the map to the metal box and then to the storage room. therefore, the wooden chest remains in the study room.
+
+brian and laura both entered the study room at the end of the sequence. since the wooden chest is still in the study room, and no one has moved it since hannah left, brian would logically assume that laura would search for the wooden chest in the study room.
+</reasoning>
+<response>
+brian thinks that laura will search for the wooden chest in the library's study room.
+</response>"
+5,53584,search_modelctxt_1-ctxt_groupn_3_fantom-private_checkpoint-100_n_10_sent_15_p_4_m_2_r_1_maxnodes_500_maxneigh_1_10-3_0.75-5_0.5_f_acc_g_intstory_w_people_gweight_0.1_neighpri_weight-goal4_foo_dill.pkl,search_modelctxt_1-ctxt_groupn_3,fantom-private,checkpoint-100,10,15,4,2,1,500,1_10-3_0.75-5_0.5,acc,intstory_w_people,0.1,weight-goal4_foo,Casey entered the library's study room. Casey left the library's study room. Alex told privately to Erin about the project management strategies. Casey entered the library's study room. Casey left the library's study room. Erin told privately to Brian about the historical research methods.,Does Casey know about project management strategies? Answer yes or no.,no,1,True,True,<knowledge>-True,0.75,no,True,"<reasoning>
+let's analyze the information step-by-step:
+1. casey entered the library's study room.
+2. casey left the library's study room.
+3. alex told privately to erin about the project management strategies.
+4. casey entered the library's study room.
+5. casey left the library's study room.
+6. erin told privately to brian about the historical research methods.
+from the given information, we can see that casey was present in the library's study room twice, but there is no mention of casey being present when alex was talking to erin about project management strategies. the only private conversation mentioned involving project management strategies is between alex and erin.
+</reasoning>
+<response>
+no
+</response>"
+6,12072,search_modelctxt_1-ctxt_groupn_3_fantom-public_checkpoint-100_n_10_sent_15_p_4_m_2_r_1_maxnodes_500_maxneigh_1_10-3_0.75-5_0.5_f_acc_g_intstory_w_people_gweight_0.1_neighpri_weight-goal4_foo_dill.pkl,search_modelctxt_1-ctxt_groupn_3,fantom-public,checkpoint-100,10,15,4,2,1,500,1_10-3_0.75-5_0.5,acc,intstory_w_people,0.1,weight-goal4_foo,Gary entered the courtroom. Alex entered the courtroom. Gary told out loud about the evidence handling. Erin entered the courtroom. Brian entered the courtroom. Brian told out loud about the day's case details.,What does Alex think about Brian's belief on evidence handling? (knows about it / does not know about it),does not know about it,2,True,True,<knowledge>-True,0.5,alex does not know about it.,True,"<reasoning>
+to determine what alex thinks about brian's belief on evidence handling, we need to analyze the information provided:
+
+1. gary entered the courtroom and told out loud about the evidence handling.
+2. erin and brian then entered the courtroom.
+3. brian told out loud about the day's case details.
+
+from this information, we can infer that:
+- gary was the one who provided information about evidence handling.
+- brian entered the courtroom after gary and told about the day's case details.
+- there is no direct mention of brian discussing evidence handling.
+
+given that alex was present in the courtroom when gary talked about evidence handling, alex would have knowledge of this information. however, there is no indication that alex heard brian discuss evidence handling. therefore, alex would not know if brian believes in the same principles of evidence handling that gary discussed.
+</reasoning>
+<response>
+alex does not know about it.
+</response>"
+7,108039,search_modelctxt_1-ctxt_groupn_3_fantom-private_checkpoint-100_n_10_sent_15_p_3_m_4_r_1_maxnodes_500_maxneigh_1_10-3_0.75-5_0.5_f_acc_g_intstory_w_people_gweight_0.1_neighpri_weight-goal4_foo_dill.pkl,search_modelctxt_1-ctxt_groupn_3,fantom-private,checkpoint-100,10,15,3,4,1,500,1_10-3_0.75-5_0.5,acc,intstory_w_people,0.1,weight-goal4_foo,Erin told privately to Casey about the upcoming community events. Erin told privately to Gary about the favorite board games. Casey told privately to Erin about the best art techniques. Gary entered the family living room. Gary left the family living room. Erin told privately to Casey about the family recipes.,What does Casey think about Gary's belief on favorite board games? (knows about it / does not know about it),does not know about it,2,True,True,<knowledge>-False,0.6666666666666666,casey thinks that gary does not know about the favorite board games.,False,"<reasoning>
+to determine what casey thinks about gary's belief on favorite board games, we need to follow the sequence of events and understand the information flow:
+
+1. erin told casey about the upcoming community events.
+2. erin told gary about the favorite board games.
+3. casey told erin about the best art techniques.
+4. gary entered the family living room.
+5. gary left the family living room.
+6. erin told casey about the family recipes.
+
+from these points, we can deduce:
+- gary was not present when erin told casey about the upcoming community events.
+- gary was not present when erin told casey about the best art techniques.
+- gary was not present when erin told casey about the family recipes.
+- gary was present when erin told casey about the favorite board games, but only indirectly through erin.
+
+since gary was not present when erin told casey about the favorite board games, casey would not have shared that information with gary. therefore, casey would think that gary does not know about the favorite board games.
+</reasoning>
+<response>
+casey thinks that gary does not know about the favorite board games.
+</response>"
+8,120861,search_modelctxt_1-ctxt_groupn_3_fantom-private+asymmetric_checkpoint-100_n_10_sent_15_p_4_m_3_r_1_maxnodes_500_maxneigh_1_10-3_0.75-5_0.5_f_acc_g_intstory_w_people_gweight_0.1_neighpri_weight-goal4_foo_dill.pkl,search_modelctxt_1-ctxt_groupn_3,fantom-private+asymmetric,checkpoint-100,10,15,4,3,1,500,1_10-3_0.75-5_0.5,acc,intstory_w_people,0.1,weight-goal4_foo,"Kevin told privately to Fiona about the set design. While this action was happening, Hannah witnessed this action in secret (and only this action). Gary entered the school library. Gary left the school library. Kevin entered the school library. Kevin told privately to Hannah about the lighting and sound. Gary told privately to Kevin about the set design.",What does Gary think about Fiona's belief on lighting and sound? (knows about it / does not know about it),does not know about it,2,True,True,<knowledge>-True,0.625,gary does not know about it.,True,"<reasoning>
+to determine what gary thinks about fiona's belief regarding the lighting and sound, we need to analyze the sequence of events and the information available to gary.
+
+1. kevin told fiona about the set design.
+2. kevin told hannah about the lighting and sound.
+3. gary entered and left the school library.
+4. kevin entered the school library and told hannah about the lighting and sound.
+5. gary told kevin about the set design.
+
+from these events, we can deduce:
+- kevin is aware of the set design and lighting/sound.
+- fiona only knows about the set design.
+- hannah knows about both the set design and the lighting/sound.
+- gary only knows about the set design (since he told kevin about it and not about the lighting/sound).
+
+given this information, gary would not know that fiona has any knowledge about the lighting and sound. fiona only knows about the set design, so gary would not think that fiona believes anything about the lighting and sound.
+</reasoning>
+<response>
+gary does not know about it.
+</response>"
+9,59515,search_modelctxt_1-ctxt_groupn_3_fantom-public_checkpoint-100_n_10_sent_15_p_4_m_3_r_1_maxnodes_500_maxneigh_1_10-3_0.75-5_0.5_f_acc_g_intstory_w_people_gweight_0.1_neighpri_weight-goal4_foo_dill.pkl,search_modelctxt_1-ctxt_groupn_3,fantom-public,checkpoint-100,10,15,4,3,1,500,1_10-3_0.75-5_0.5,acc,intstory_w_people,0.1,weight-goal4_foo,Julia entered the vet shop examination room. Erin entered the vet shop examination room. Julia told out loud about the equipment maintenance schedules. Erin left the vet shop examination room. Hannah entered the vet shop examination room. Hannah told out loud about the equipment maintenance schedules. Hannah told out loud about the patient care protocols. Julia left the vet shop examination room. Fiona entered the vet shop examination room.,What does Julia think about Erin's belief on patient care protocols? (knows about it / does not know about it),does not know about it,2,True,True,<knowledge>-True,0.75,julia thinks that erin does not know about the patient care protocols.,False,"<reasoning>
+to determine what julia thinks about erin's belief on patient care protocols, we need to analyze the sequence of events and the information provided:
+
+1. julia and erin both entered the examination room.
+2. julia spoke about equipment maintenance schedules.
+3. erin left the examination room.
+4. hannah entered and spoke about equipment maintenance schedules.
+5. hannah then spoke about patient care protocols.
+6. julia left the examination room.
+7. fiona entered the examination room.
+
+the key point is that erin left the examination room before hannah spoke about patient care protocols. this means erin did not hear hannah's information about patient care protocols. therefore, erin would not have any belief about patient care protocols based on the information provided.
+
+julia, who was present when hannah spoke about patient care protocols, would know that erin did not hear this information. thus, julia would think that erin does not know about the patient care protocols.
+</reasoning>
+<response>
+julia thinks that erin does not know about the patient care protocols.
+</response>"
